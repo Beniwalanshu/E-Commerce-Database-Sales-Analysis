@@ -1,0 +1,31 @@
+product_id,product_name,category,sub_category,cost_price_inr,selling_price_inr
+PROD-01,OnePlus Nord 4 5G (256GB),Electronics,Smartphones,23500,29999
+PROD-02,Samsung Galaxy Watch 6,Electronics,Wearables,15500,21999
+PROD-03,Sony WH-1000XM5 Headphones,Electronics,Audio,19800,26990
+PROD-04,boAt Airdopes 441 Pro,Electronics,Audio,950,1999
+PROD-05,Lenovo IdeaPad Slim 5,Electronics,Laptops,46000,57990
+PROD-06,Mi 10000mAh 33W Power Bank,Electronics,Accessories,1100,1799
+PROD-07,Nike Revolution 7 Running Shoes,Fashion,Footwear,2200,3695
+PROD-08,Levi's 511 Slim Fit Jeans,Fashion,Apparel,1650,2999
+PROD-09,Allen Solly Formal Linen Shirt,Fashion,Apparel,1250,2299
+PROD-10,Titan Neo Analog Leather Watch,Fashion,Accessories,2800,4995
+PROD-11,Wildcraft 45L Travel Backpack,Fashion,Bags,1350,2499
+PROD-12,Puma Unisex Cotton Trackpants,Fashion,Apparel,1050,1899
+PROD-13,Philips Air Fryer HD9200,Home & Kitchen,Appliances,5400,7995
+PROD-14,Prestige Svachh Pressure Cooker 5L,Home & Kitchen,Cookware,1750,2650
+PROD-15,Milton Thermosteel Flask 1000ml,Home & Kitchen,Dining,620,1049
+PROD-16,Wakefit Orthopedic Memory Pillow,Home & Kitchen,Bedding,850,1499
+PROD-17,Eureka Forbes Quick Clean Vacuum,Home & Kitchen,Appliances,2600,3899
+PROD-18,Solimo 100% Cotton Bedsheet Set,Home & Kitchen,Bedding,680,1199
+PROD-19,Minimalist 10% Niacinamide Serum,Beauty & Health,Skincare,340,599
+PROD-20,Mamaearth Onion Hair Oil 250ml,Beauty & Health,Haircare,240,419
+PROD-21,MuscleBlaze Biozyme Whey 1kg,Beauty & Health,Nutrition,1750,2499
+PROD-22,Philips OneBlade Hybrid Trimmer,Beauty & Health,Grooming,1350,2199
+PROD-23,Neutrogena Hydro Boost Water Gel,Beauty & Health,Skincare,680,1150
+PROD-24,Cosco Rio Football Size 5,Sports & Fitness,Team Sports,480,849
+PROD-25,Boldfit Heavy Resistance Bands Set,Sports & Fitness,Gym Gear,420,799
+PROD-26,Yonex GR 303 Badminton Racquet,Sports & Fitness,Racquet Sports,650,1099
+PROD-27,Strauss Anti-Skid Yoga Mat 6mm,Sports & Fitness,Yoga,490,899
+PROD-28,Atomic Habits - James Clear,Books & Media,Self-Help,260,499
+PROD-29,The Psychology of Money,Books & Media,Finance,220,399
+PROD-30,Python for Data Analysis (3rd Ed),Books & Media,Technology,1450,2299
